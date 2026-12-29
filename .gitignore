@@ -1,0 +1,19 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Test & tool caches
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Generated local SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Virtual environments & secrets
+.venv/
+venv/
+.env

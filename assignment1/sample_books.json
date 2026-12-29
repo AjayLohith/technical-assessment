@@ -1,0 +1,23 @@
+{
+  "_note": "Sample Open Library-shaped payload for offline testing only.",
+  "docs": [
+    {
+      "key": "/works/OL12345W",
+      "title": "Learning Python",
+      "author_name": ["Mark Lutz"],
+      "first_publish_year": 1999
+    },
+    {
+      "key": "/works/OL67890W",
+      "title": "Automate the Boring Stuff with Python",
+      "author_name": ["Al Sweigart"],
+      "first_publish_year": 2015
+    },
+    {
+      "key": "/works/OL11111W",
+      "title": "Python Cookbook",
+      "author_name": ["David Beazley", "Brian K. Jones"],
+      "first_publish_year": 2002
+    }
+  ]
+}
